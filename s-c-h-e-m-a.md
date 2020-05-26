@@ -39,7 +39,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
-* `follower_id` references `users
+* `follower_id` references `users`
 * index on `[:follower_id, :user_id], unique: true`
 
 ### `likes`
@@ -65,7 +65,7 @@
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
 
-* `photo_id` references `photos
+* `photo_id` references `photos`
 * `commenter_id` references `users`
 * `parent_commenter_id` references `comments`
 * index on `photo_id`
