@@ -17,9 +17,10 @@
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
-| `title`           | string    |  not null, indexed    |
+| `title`           | string    | not null, indexed     |
 | `description`     | string    |                       |
 | `category`        | string    | not null              |
+| `location`        | string    |                       |
 | `photographer_id` | string    | not null, indexed     |
 | `archived`        | string    | not null              |
 | `created_at`      | datetime  | not null              |
@@ -40,7 +41,7 @@
 
 * `user_id` references `users`
 * `follower_id` references `users`
-* index on `[:follower_id, :user_id], unique: true`
+* index on `[:user_id, :follower_id], unique: true`
 
 ### `likes`
 | column name  | data type | details                        |
@@ -71,3 +72,17 @@
 * index on `photo_id`
 * index on `commenter_id`
 * index on `parent_comment_id`
+
+### `users_profile`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `user_id`   | string    | not null, indexed, foreign_key |
+| `photo_id`  | string    | not null, indexed, foreign_key |
+| `archived`  | string    | not null, indexed, foreign_key |
+
+* `user_id` references `users`
+* `photo_id` references `photos`
+* `archived` references `photos`
+* index on `[:user_id, :photo_id], unique: true`
+* index on `archived`
