@@ -1,5 +1,5 @@
 ## HTML
-* `GET / ` `StaticPagesController#root`
+* `GET /`  `StaticPagesController#root`
 ## API EndPoints
 ### `users`
 * `GET /api/users` - returns user information
