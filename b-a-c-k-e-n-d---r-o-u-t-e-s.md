@@ -2,17 +2,18 @@
 * `GET /`  `StaticPagesController#root`
 ## API EndPoints
 ### `users`
-* `GET /api/users` - returns user information
+* `GET /api/users` - users index
+* `GET /api/users/:id` - returns a user
 * `POST /api/users` - create new user
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `photos`
-* `GET /api/photo` - returns relevant photos
-* `GET /api/photo/:id` - returns a photo
-* `POST /api/photo` - post a photo
-* `PATCH /api/photo/:id` - edit photo's information including: title, description, location
-* `DELETE /api/photo/:id` - delete a photo
+* `GET /api/photos` - returns relevant photos
+* `GET /api/photos/:id` - returns a photo
+* `POST /api/photos` - post a photo
+* `PATCH /api/photos/:id` - edit photo's information including: title, description, location
+* `DELETE /api/photos/:id` - delete a photo
 ### `comments`
 * `GET /api/photos/:photo_id/comments` - returns all comments pertaining to photo
 * `POST /api/photos/:photo_id/comments` - post a comment for a picture
