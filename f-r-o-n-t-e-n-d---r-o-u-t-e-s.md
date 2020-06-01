@@ -12,7 +12,7 @@ The following routes will render components between `navbar` and `footer`:
      * `SessionForm`
 * `/signup`
      * `SessionForm`
-* `/:username`
+* `/:userid`
      * `UsersProfile`
           * `FollowIndex`
      * `PhotoIndex`
