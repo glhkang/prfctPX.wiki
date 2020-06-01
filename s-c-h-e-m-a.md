@@ -22,7 +22,7 @@
 | `category`        | string    | not null              |
 | `location`        | string    |                       |
 | `photographer_id` | string    | not null, indexed     |
-| `archived`        | string    | not null              |
+| `archived`        | boolean    | not null              |
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 
@@ -79,7 +79,7 @@
 | `id`        | integer   | not null, primary key          |
 | `user_id`   | string    | not null, indexed, foreign_key |
 | `photo_id`  | string    | not null, indexed, foreign_key |
-| `archived`  | string    | not null, indexed, foreign_key |
+| `archived`  | boolean    | not null, indexed, foreign_key |
 
 * `user_id` references `users`
 * `photo_id` references `photos`
