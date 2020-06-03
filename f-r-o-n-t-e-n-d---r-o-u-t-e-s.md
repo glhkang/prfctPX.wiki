@@ -2,12 +2,12 @@
 * `Root`
      * `App`
           * `NavBar`
-          * main component
+          * `Main Component`
           * `Footer`
 ### Routes
 The following routes will render components between `navbar` and `footer`:
 * `/`
-     * `Main`
+     * `Splash`
 * `/login`
      * `SessionForm`
 * `/signup`
